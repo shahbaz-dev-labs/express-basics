@@ -1,0 +1,21 @@
+{
+  "name": "express-basics",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "scripts": {
+    "hello": "node --watch 1-hello.js",
+    "routing": "node --watch 2-routing.js",
+    "middleware": "node --watch 3-middleware.js",
+    "lifecycle": "node --watch 4-lifecycle.js",
+    "todo": "node --watch 5-todo-api.js",
+    "mini": "node --watch 6-mini-express.js"
+  },
+  "version": "1.0.0",
+  "description": "Express fundamentals: routing, middleware and the request lifecycle",
+  "engines": {
+    "node": ">=22"
+  }
+}
